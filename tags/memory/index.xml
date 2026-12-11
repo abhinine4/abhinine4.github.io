@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Memory on Spacebar</title>
+    <link>https://abhinine4.github.io/tags/memory/</link>
+    <description>Recent content in Memory on Spacebar</description>
+    <image>
+      <title>Spacebar</title>
+      <url>https://abhinine4.github.io/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</url>
+      <link>https://abhinine4.github.io/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</link>
+    </image>
+    <generator>Hugo -- 0.147.9</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 11 Dec 2026 19:05:00 +0530</lastBuildDate>
+    <atom:link href="https://abhinine4.github.io/tags/memory/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Arithmetic of Context: What 1M Tokens Actually Costs</title>
+      <link>https://abhinine4.github.io/posts/tech/kv-cache-arithmetic/</link>
+      <pubDate>Fri, 11 Dec 2026 19:05:00 +0530</pubDate>
+      <guid>https://abhinine4.github.io/posts/tech/kv-cache-arithmetic/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;The KV cache&lt;/strong&gt; is the memory a model pays to remember its own context, and in 2026 it is the number that decides whether a million-token request fits on your hardware. Every lab now advertises a 1M window; the caches behind those windows differ by a factor of &lt;strong&gt;138&lt;/strong&gt;. This article derives the cost from first principles, computes it across six current models from their published configs, and separates the three levers that produce the spread.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
